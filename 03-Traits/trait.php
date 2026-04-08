@@ -1,0 +1,22 @@
+<?php 
+
+    trait Log 
+    {
+        protected function log($message)
+        {
+            echo "{$message}\n";
+        }
+    }
+
+    class Table
+    {
+        use log;
+
+        public function save()
+        {
+            $this->log("create log");
+        }
+    }
+
+
+    (new Table())->save();
